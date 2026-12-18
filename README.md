@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Saqib Ahmed 👋
 
-<!--
-**darktheknight/darktheknight** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & CEO — Nexus Automation**
+AI chatbots & workflow automation for US/UK e-commerce brands.
 
-Here are some ideas to get you started:
+## What I do
+- 🤖 AI customer-support chatbots for Shopify & e-commerce stores
+- ⚙️ Workflow automation that saves teams hours every week
+- 📈 Systems that turn support tickets into sales
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building
+- **Nexus Automation** — automation agency for e-commerce brands
+- Content systems for YouTube & social media at scale
+
+## Let's connect
+- 💼 LinkedIn: https://www.linkedin.com/in/saqib-nexus/
+- 📧 aquila.aisolutions@gmail.com
+- 💬 DM "AUTOMATE" for a free 15-minute automation audit
